@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Our Heritage | Highveld Honey Farms</title>
+  <meta name="description" content="Discover the history of Highveld Honey Farms, producing pure South African honey since the 1960s. Learn about our 8,000+ active hives and beekeeping legacy.">
+  <meta name="author" content="Highveld Honey Farms">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="Highveld honey farm logo/4.png">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+  <!-- Global Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo-wrapper" id="navLogo">
+        <img src="Highveld honey farm logo/4.png" alt="Highveld Honey Farms Logo" class="logo-img">
+        <span class="logo-text">Highveld Honey</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="heritage.html" class="active">Heritage</a></li>
+        <li><a href="brands.html">Brands</a></li>
+        <li><a href="varieties.html">Varieties</a></li>
+        <li><a href="shop.html">Farm Shop</a></li>
+        <li><a href="pollination.html">Pollination</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <a href="contact.html" class="cta-button-nav">Get In Touch</a>
+
+      <!-- Mobile Hamburger Burger -->
+      <div class="burger" id="burgerToggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 100px;">
+    <!-- Heritage & Story Section -->
+    <section class="section theme-light-green" id="heritage" style="min-height: 80vh; display: flex; align-items: center;">
+      <div class="container heritage-grid">
+        <div class="heritage-visual reveal">
+          <div class="h-img-1">
+            <img src="Inspo/bees-honeycomb.jpg" alt="Bees on honeycomb with liquid honey">
+          </div>
+          <div class="h-img-2">
+            <img src="Inspo/bee-pattern.jpg" alt="Gold floral bee pattern illustration">
+          </div>
+        </div>
+        <div class="heritage-content reveal" style="transition-delay: 0.2s;">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title mb-md">Crafting Purity for Generations</h2>
+          <p class="heritage-lead">
+            What started as a passionate hobby in the 1960s has grown into one of the largest and most respected honey production farms in the Southern Hemisphere.
+          </p>
+          <p class="heritage-body">
+            Based in Benoni, Gauteng, Highveld Honey Farms manages a vast network of hives, moving them seasonally to capture the best nectar flows. We combine decades-long beekeeping wisdom with a state-of-the-art, food-safety-audited packaging plant.
+          </p>
+          
+          <div class="heritage-stats">
+            <div class="stat-item">
+              <h3>8,000+</h3>
+              <p>Active Hives</p>
+            </div>
+            <div class="stat-item">
+              <h3>60+</h3>
+              <p>Years Heritage</p>
+            </div>
+            <div class="stat-item">
+              <h3>100%</h3>
+              <p>Traceable</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Highveld Honey</h3>
+          <p>Harvesting purity and supporting sustainable agriculture across Southern Africa since the 1960s.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul class="footer-nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="heritage.html">Heritage</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="varieties.html">Tasting Gallery</a></li>
+            <li><a href="shop.html">Farm Shop</a></li>
+            <li><a href="pollination.html">Pollination</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-subscribe">
+          <h4>Subscribe to the Hive</h4>
+          <p>Get notified about seasonal honey varieties, harvest schedules, and beekeeping events.</p>
+          <form class="subscribe-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Your email address" class="subscribe-input" required>
+            <button type="submit" class="subscribe-btn">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Highveld Honey Farms. All rights reserved.</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon-link" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+          <a href="#" class="social-icon-link" aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+          <a href="#" class="social-icon-link" aria-label="Twitter"><ion-icon name="logo-twitter"></ion-icon></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <img src="Inspo/flying-bee.png" alt="Flying Bee" class="flying-bee">
+  <script src="app.js"></script>
+</body>
+</html>

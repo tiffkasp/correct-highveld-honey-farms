@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Pollination Services | Highveld Honey Farms</title>
+  <meta name="description" content="We provide professional agricultural pollination services for commercial orchards and farms, securing yields for sunflower, citrus, aloe, macadamias, and almonds.">
+  <meta name="author" content="Highveld Honey Farms">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="Highveld honey farm logo/4.png">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+  <!-- Global Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo-wrapper" id="navLogo">
+        <img src="Highveld honey farm logo/4.png" alt="Highveld Honey Farms Logo" class="logo-img">
+        <span class="logo-text">Highveld Honey</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="heritage.html">Heritage</a></li>
+        <li><a href="brands.html">Brands</a></li>
+        <li><a href="varieties.html">Varieties</a></li>
+        <li><a href="shop.html">Farm Shop</a></li>
+        <li><a href="pollination.html" class="active">Pollination</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <a href="contact.html" class="cta-button-nav">Get In Touch</a>
+
+      <!-- Mobile Hamburger Burger -->
+      <div class="burger" id="burgerToggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 100px;">
+    <!-- Pollination Services -->
+    <section class="section pollination-section theme-dark-green" id="pollination" style="min-height: 80vh; display: flex; align-items: center;">
+      <div class="container pollination-grid">
+        <div class="pollination-content reveal">
+          <span class="section-label" style="color: var(--color-gold);">Agricultural Support</span>
+          <h2 class="section-title mb-md">Professional Pollination Services</h2>
+          <p class="pollination-text">
+            Healthy bees grow healthy crops. Highveld Honey Farms provides professional pollination services to commercial farmers, ensuring high yield and quality harvests.
+          </p>
+          <p class="pollination-text" style="font-size: 0.95rem; opacity: 0.8;">
+            We transport strong, active hives to orchards and fields at key blooming cycles, servicing various South African provinces including Gauteng, Free State, KwaZulu-Natal, Mpumalanga, and Limpopo.
+          </p>
+
+          <div class="pollination-highlights">
+            <div class="highlight-box">
+              <h4>Key Crops</h4>
+              <p>Aloe, Sunflower, Macadamia, Almonds, Citrus, Blueberries.</p>
+            </div>
+            <div class="highlight-box">
+              <h4>Coverage</h4>
+              <p>National coverage with GPS-tracked apiary logistics.</p>
+            </div>
+          </div>
+        </div>
+        <div class="pollination-visual reveal" style="transition-delay: 0.2s;">
+          <img src="Inspo/pollination-bee.jpg" alt="Active honey bee pollinating flower">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Highveld Honey</h3>
+          <p>Harvesting purity and supporting sustainable agriculture across Southern Africa since the 1960s.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul class="footer-nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="heritage.html">Heritage</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="varieties.html">Tasting Gallery</a></li>
+            <li><a href="shop.html">Farm Shop</a></li>
+            <li><a href="pollination.html">Pollination</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-subscribe">
+          <h4>Subscribe to the Hive</h4>
+          <p>Get notified about seasonal honey varieties, harvest schedules, and beekeeping events.</p>
+          <form class="subscribe-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Your email address" class="subscribe-input" required>
+            <button type="submit" class="subscribe-btn">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Highveld Honey Farms. All rights reserved.</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon-link" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+          <a href="#" class="social-icon-link" aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+          <a href="#" class="social-icon-link" aria-label="Twitter"><ion-icon name="logo-twitter"></ion-icon></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <img src="Inspo/flying-bee.png" alt="Flying Bee" class="flying-bee">
+  <script src="app.js"></script>
+</body>
+</html>

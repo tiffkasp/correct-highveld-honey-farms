@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Contact Us | Highveld Honey Farms</title>
+  <meta name="description" content="Get in touch with Highveld Honey Farms. View our Rynfield, Benoni shop location, opening hours, contact details, or send an inquiry for wholesale orders and services.">
+  <meta name="author" content="Highveld Honey Farms">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="Highveld honey farm logo/4.png">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+  <!-- Global Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo-wrapper" id="navLogo">
+        <img src="Highveld honey farm logo/4.png" alt="Highveld Honey Farms Logo" class="logo-img">
+        <span class="logo-text">Highveld Honey</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="heritage.html">Heritage</a></li>
+        <li><a href="brands.html">Brands</a></li>
+        <li><a href="varieties.html">Varieties</a></li>
+        <li><a href="shop.html">Farm Shop</a></li>
+        <li><a href="pollination.html">Pollination</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+
+      <a href="contact.html" class="cta-button-nav">Get In Touch</a>
+
+      <!-- Mobile Hamburger Burger -->
+      <div class="burger" id="burgerToggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 100px;">
+    <!-- Contact & Visit Section -->
+    <section class="section theme-beige" id="contact" style="min-height: 80vh;">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Connect with Us</span>
+          <h2 class="section-title">Visit Our Farm Shop</h2>
+          <p class="section-subtitle">Have inquiries about wholesale orders, apiary supplies, or just want to purchase fresh honey? Drop by or message our team.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left side: info blocks -->
+          <div class="contact-info-panel reveal">
+            <div class="contact-info-blocks">
+              <div class="info-block-item">
+                <h4>Farm Shop Location</h4>
+                <p>Plot 185, Uys Street, Rynfield Agricultural Holdings,<br>Benoni, Gauteng, South Africa</p>
+              </div>
+
+              <div class="info-block-item">
+                <h4>Contact Details</h4>
+                <p>Phone: <a href="tel:+27118491990">+27 11 849 1990</a><br>Email: <a href="mailto:info@highveldhoney.co.za">info@highveldhoney.co.za</a></p>
+              </div>
+
+              <div class="info-block-item">
+                <h4>Regulatory Standards</h4>
+                <p>We operate under certified food safety and quality standards to ensure every drop of honey is safe, tested, and high grade.</p>
+              </div>
+            </div>
+
+            <div class="operating-hours-box">
+              <h4>Shop Opening Hours</h4>
+              <ul>
+                <li><span class="day">Monday – Friday</span><span class="time">08:30 – 17:00</span></li>
+                <li><span class="day">Saturday</span><span class="time">08:30 – 13:00</span></li>
+                <li><span class="day">Sunday &amp; Public Holidays</span><span class="time">Closed</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right side: Inquiry Form -->
+          <div class="contact-form-panel reveal" style="transition-delay: 0.2s;">
+            <form id="inquiryForm" action="#" method="POST">
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="nameInput" class="form-label">Full Name</label>
+                  <input type="text" id="nameInput" class="form-control" placeholder="E.g., John Doe" required>
+                </div>
+                <div class="form-group">
+                  <label for="emailInput" class="form-label">Email Address</label>
+                  <input type="email" id="emailInput" class="form-control" placeholder="E.g., name@domain.com" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subjectSelect" class="form-label">Inquiry Type</label>
+                <select id="subjectSelect" class="form-control" required>
+                  <option value="" disabled selected>Select an option...</option>
+                  <option value="wholesale">Wholesale &amp; Retail Honey Orders</option>
+                  <option value="beekeeping">Beekeeping Gear &amp; Supplies</option>
+                  <option value="pollination">Pollination Services</option>
+                  <option value="raw">Raw Materials (Beeswax, Pollen, etc.)</option>
+                  <option value="other">General Question</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="messageTextarea" class="form-label">Your Message</label>
+                <textarea id="messageTextarea" class="form-control" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+              
+              <div class="form-status" id="formStatus"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Highveld Honey</h3>
+          <p>Harvesting purity and supporting sustainable agriculture across Southern Africa since the 1960s.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul class="footer-nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="heritage.html">Heritage</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="varieties.html">Tasting Gallery</a></li>
+            <li><a href="shop.html">Farm Shop</a></li>
+            <li><a href="pollination.html">Pollination</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-subscribe">
+          <h4>Subscribe to the Hive</h4>
+          <p>Get notified about seasonal honey varieties, harvest schedules, and beekeeping events.</p>
+          <form class="subscribe-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Your email address" class="subscribe-input" required>
+            <button type="submit" class="subscribe-btn">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Highveld Honey Farms. All rights reserved.</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon-link" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+          <a href="#" class="social-icon-link" aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+          <a href="#" class="social-icon-link" aria-label="Twitter"><ion-icon name="logo-twitter"></ion-icon></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <img src="Inspo/flying-bee.png" alt="Flying Bee" class="flying-bee">
+  <script src="app.js"></script>
+</body>
+</html>

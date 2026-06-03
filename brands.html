@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Our Brands | Highveld Honey Farms</title>
+  <meta name="description" content="Explore our signature honey brands. Highveld Honey offers 100% pure raw local honey, while Little Bee Honey offers premium compliant honey blends for daily sweetness.">
+  <meta name="author" content="Highveld Honey Farms">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="Highveld honey farm logo/4.png">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+  <!-- Global Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo-wrapper" id="navLogo">
+        <img src="Highveld honey farm logo/4.png" alt="Highveld Honey Farms Logo" class="logo-img">
+        <span class="logo-text">Highveld Honey</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="heritage.html">Heritage</a></li>
+        <li><a href="brands.html" class="active">Brands</a></li>
+        <li><a href="varieties.html">Varieties</a></li>
+        <li><a href="shop.html">Farm Shop</a></li>
+        <li><a href="pollination.html">Pollination</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <a href="contact.html" class="cta-button-nav">Get In Touch</a>
+
+      <!-- Mobile Hamburger Burger -->
+      <div class="burger" id="burgerToggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 100px;">
+    <!-- Our Dual Brands Section -->
+    <section class="section brands-showcase theme-beige" id="brands" style="min-height: 80vh;">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Our House Brands</span>
+          <h2 class="section-title">A Brand for Every Palette</h2>
+          <p class="section-subtitle">Whether you crave purely local single-origin profiles or an accessible blend, our dual brands deliver exceptional taste.</p>
+        </div>
+
+        <div class="brands-container">
+          <!-- Brand 1: Highveld Honey Farms -->
+          <div class="brand-card highveld reveal">
+            <div class="brand-image-wrapper">
+              <img src="Inspo/brand-highveld.jpg" alt="Active honey bees landing on hive slot" class="brand-image">
+              <div class="brand-logo-badge">
+                <img src="Highveld honey farm logo/4.png" alt="Highveld Honey Logo Option">
+              </div>
+            </div>
+            <div class="brand-info">
+              <div class="brand-name">
+                Highveld Honey
+                <span class="brand-tag">Pure SA Honey</span>
+              </div>
+              <p class="brand-description">
+                Our flagship brand represents the true essence of South Africa. Sourced exclusively from local nectar blooms, this honey is raw, unfiltered, and carries rich, authentic flavor profiles unique to our local flora.
+              </p>
+              <ul class="brand-features">
+                <li>100% South African origin</li>
+                <li>Raw, unpasteurized, and minimally strained</li>
+                <li>Directly supports local biodiversity and agriculture</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Brand 2: Little Bee Honey -->
+          <div class="brand-card littlebee reveal" style="transition-delay: 0.2s;">
+            <div class="brand-image-wrapper">
+              <img src="Inspo/brand-littlebee.jpg" alt="Rows of honey jars on display shelf" class="brand-image">
+              <div class="brand-logo-badge">
+                <img src="Highveld honey farm logo/4.png" alt="Little Bee Logo Option">
+              </div>
+            </div>
+            <div class="brand-info">
+              <div class="brand-name">
+                Little Bee Honey
+                <span class="brand-tag">Premium Blend</span>
+              </div>
+              <p class="brand-description">
+                Little Bee is our sweet, everyday companion. Complying strictly with South African regulations, it features a carefully balanced blend of local and select imported honeys to maintain consistent flavor and sweetness year-round.
+              </p>
+              <ul class="brand-features">
+                <li>Balanced sweet profile, perfect for cooking & tea</li>
+                <li>Fully compliant with labeling & food safety regulations</li>
+                <li>Accessible price without compromising on testing standards</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Highveld Honey</h3>
+          <p>Harvesting purity and supporting sustainable agriculture across Southern Africa since the 1960s.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul class="footer-nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="heritage.html">Heritage</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="varieties.html">Tasting Gallery</a></li>
+            <li><a href="shop.html">Farm Shop</a></li>
+            <li><a href="pollination.html">Pollination</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-subscribe">
+          <h4>Subscribe to the Hive</h4>
+          <p>Get notified about seasonal honey varieties, harvest schedules, and beekeeping events.</p>
+          <form class="subscribe-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Your email address" class="subscribe-input" required>
+            <button type="submit" class="subscribe-btn">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Highveld Honey Farms. All rights reserved.</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon-link" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+          <a href="#" class="social-icon-link" aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+          <a href="#" class="social-icon-link" aria-label="Twitter"><ion-icon name="logo-twitter"></ion-icon></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <img src="Inspo/flying-bee.png" alt="Flying Bee" class="flying-bee">
+  <script src="app.js"></script>
+</body>
+</html>
